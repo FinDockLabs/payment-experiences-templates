@@ -37,7 +37,7 @@ FinDock needs a success and a failure URL for every payment. The flow uses `http
 To set custom fields on the new Recurring Donation or Installment, add them to the `Assign custom RD fields` or `Assign custom installment fields` assignment.
 
 ## Prerequisites
-- FinDock is installed and configured.
+- FinDock November 2026 or later is installed and configured.
 - FinDock for NPSP is installed and configured, and its source connector `PaymentHub-for-NPSP` is active.
 - At least one [payment extension](https://docs.findock.com/docs/payment-processors) is installed and configured.
 - Digital Experiences is enabled in the org.

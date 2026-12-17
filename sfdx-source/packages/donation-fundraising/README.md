@@ -43,7 +43,7 @@ FinDock needs a success and a failure URL for every payment. Both flows use `htt
 To set custom fields on the new Gift Commitment, add them to the `Assign custom GC fields` assignment in `Donation_Flow`.
 
 ## Prerequisites
-- FinDock is installed and configured.
+- FinDock November 2026 or later is installed and configured.
 - FinDock for Fundraising is installed and configured, and its source connector `FinDock-for-Fundraising` is active.
 - At least one [payment extension](https://docs.findock.com/docs/payment-processors) is installed and configured.
 - Digital Experiences is enabled in the org.
